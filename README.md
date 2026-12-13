@@ -6,9 +6,13 @@ Minimal, responsive, static portfolio, with independent primary-evidence links. 
 
 The portfolio specialises in semantic integrity, formal verification and mathematical correctness across aerospace, AI and scientific computing.
 
-GitHub author-search snapshot (26 November 2026): 58 external submissions across 30 repositories, including 26 merged PRs across 13 repositories. Own-account and Metalogic Labs repositories are excluded. The count includes checker submissions and updates, not just original defect discoveries. [Browse the search](https://github.com/pulls?q=is%3Apr+author%3Aheathsanchez+-user%3Aheathsanchez+-org%3Ametalogiclabs+-user%3Ametalogiclabs).
+GitHub author-search snapshot (14 December 2026) covers 86 public external submissions across 35 repositories, including 44 merged PRs across 16 repositories. Eleven merged in NASA/JPL L4YAML. Own-account and Metalogic Labs repositories are excluded. The count includes checker submissions and updates, not just original defect discoveries. [Browse the search](https://github.com/search?type=pullrequests&q=is%3Apr+is%3Apublic+author%3Aheathsanchez+-user%3Aheathsanchez+-org%3Ametalogiclabs+-user%3Ametalogiclabs).
 
 Selected merged work:
+
+- [L4YAML #476](https://github.com/nasa-jpl/L4YAML/pull/476) and [#371](https://github.com/nasa-jpl/L4YAML/pull/371) cover the six scanner writers and axiom replay.
+- [MCAP #1970](https://github.com/foxglove/mcap/pull/1970), [ANISE #940](https://github.com/nyx-space/anise/pull/940) and [cantools #910](https://github.com/cantools/cantools/pull/910) cover schema identity, binary compatibility and cache correctness.
+- [Arena Beta #16](https://github.com/leanprover/lean-kernel-arena-beta/pull/16) registers the combined Nucleus revision.
 - [L4YAML #1](https://github.com/nasa-jpl/L4YAML/pull/1): serialization proofs and a bounded normative/runtime anchor-policy separator; full parser correspondence remains open.
 - [ANISE #912](https://github.com/nyx-space/anise/pull/912): rotating-frame transformation composition.
 - [Nyx #615](https://github.com/nyx-space/nyx/pull/615): trajectory frame identity.

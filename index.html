@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#111b24">
-  <meta name="description" content="Heath Sanchez — independent software assurance researcher and MathGraph founder. Formal verification, semantic integrity and mathematical correctness across aerospace, AI and scientific computing.">
+  <meta name="description" content="Heath Sanchez, founder of Metalogic Labs and creator of MathGraph. Independent software assurance across aerospace, robotics, AI and scientific computing.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Heath Sanchez — Independent Software Assurance Researcher">
-  <meta property="og:description" content="I investigate consequential correctness failures that conventional tests and formal verification can miss. Inspect merged upstream contributions and discuss a scoped investigation.">
+  <meta property="og:description" content="I find errors in software that passes its tests. Explore merged contributions to NASA/JPL’s L4YAML, ANISE, MCAP and ONNX.">
   <meta name="author" content="Heath Sanchez">
   <link rel="icon" type="image/jpeg" href="heath-headshot.jpg?v=20261027b">
   <title>Heath Sanchez — Independent Software Assurance Researcher</title>
@@ -67,7 +67,7 @@
     .btn.secondary { background:transparent; }
     .btn.secondary:hover { background:white; }
     .btn.lime { background:var(--acid); color:var(--ink); border-color:var(--acid); }
-    .hero-note { margin:17px 0 0; color:#708089; font-size:12px; }
+    .hero-note { margin:17px 0 0; color:#566872; font-size:12px; }
 
     .proof-panel { border-radius:22px; background:var(--navy); color:white; padding:27px; transform:rotate(1deg); box-shadow:0 30px 60px rgba(17,27,36,.15); position:relative; }
     .proof-panel:before { content:""; position:absolute; width:125px; height:125px; border:1px solid #d7fd70; opacity:.3; border-radius:50%; top:-44px; right:-25px; z-index:-1; }
@@ -120,7 +120,7 @@
     .work-card .linkrow a {font-weight:830;font-size:13px;text-decoration:none;border-bottom:1px solid var(--ink);}
     .work-card .linkrow a:hover {color:var(--blue);border-color:var(--blue);}
     .work-card .linkrow span {color:#7a8890;font-size:11px;text-align:right;line-height:1.2;}
-    .work-note {font-size:12px;color:#697780;max-width:870px;margin-top:24px;line-height:1.7;}
+    .work-note {font-size:13px;color:#53616b;max-width:870px;margin-top:24px;line-height:1.7;}
     .case-band { background:#e9eee9; border-block:1px solid #d4dad4; }
     .two-col {display:grid;grid-template-columns:1fr 1fr;gap:75px;align-items:center;}
     .approach-items { display:grid; gap:17px; }
@@ -151,7 +151,7 @@
     .film-content .duration {color:var(--acid);font-size:12px;font-weight:840;letter-spacing:.14em;text-transform:uppercase;}
     .film-content h3{font:800 clamp(28px,3.3vw,46px)/1.07 var(--display);letter-spacing:-.065em;margin:15px 0;}
     .film-content p{color:#bbcad0;font-size:15px;margin-bottom:27px;}
-    .film-notice{font-size:11px;color:#9babb2;margin:15px 0 0;}
+
     .contact-section{padding:110px 0 95px;background:var(--acid);text-align:center;}
     .contact-section h2{max-width:900px;margin:0 auto 26px;font-size:clamp(52px,7vw,100px);}
     .contact-section p{max-width:610px;margin:0 auto 27px;color:#3f4e3b;font-size:18px;}
@@ -171,7 +171,7 @@
       .exp-grid{gap:32px;}
       .work-card{padding:21px;min-height:358px;}
     }
-    @media(max-width:760px){
+    @media(max-width:920px){
       .wrap{width:min(100% - 36px,620px);}
       .nav{height:67px;}
       .availability{display:none;}
@@ -238,11 +238,11 @@
     <div>
       <div class="eyebrow">Independent software assurance · MathGraph founder</div>
       <h1>Hard problem?<br><span>Good.</span></h1>
-      <p class="lead">I find consequential correctness failures in software that <strong>appears to be correct.</strong></p>
-      <p style="max-width:590px;color:#637079;font-size:15px;">I’m an independent software assurance researcher and the founder of Metalogic Labs, working through <a href="https://mathgraph.org/assurance/">MathGraph</a>. I specialise in formal verification, semantic integrity and mathematical correctness across aerospace, AI and scientific computing. My work tests whether specifications, implementations and verification evidence preserve the meaning of the requirements that matter.</p>
+      <p class="lead">I find errors in software that <strong>passes its tests.</strong></p>
+      <p style="max-width:590px;color:#637079;font-size:15px;">I work with engineering teams to check whether their software does what they rely on, from orbital calculations to AI model conversions. I founded <a href="https://metalogiclabs.xyz/">Metalogic Labs</a> and built <a href="https://mathgraph.org/">MathGraph</a> to show which claims need fresh evidence when code changes.</p>
       <div class="hero-mini"><span class="tag">Formal verification</span><span class="tag">Semantic integrity</span><span class="tag">Scientific software assurance</span></div>
       <div class="btns"><a class="btn primary" href="#contact">Discuss a scoped investigation <span aria-hidden="true">↘</span></a><a class="btn secondary" href="#evidence">Explore my work <span aria-hidden="true">↘</span></a></div>
-      <p class="hero-note">Based in New Zealand · Remote, fixed-scope research and engineering projects</p>
+      <p class="hero-note">Tauranga, New Zealand · Available for remote, fixed-scope investigations</p>
     </div>
     <div class="proof-panel" aria-label="Problem solving approach">
       <div class="panel-top"><span class="overline">The way I work / 001</span><span class="panel-circles"><i></i><i></i><i></i></span></div>
@@ -259,123 +259,157 @@
 
 <div class="metric-bar">
  <div class="wrap metrics">
-   <div class="metric"><strong>26</strong><small>Merged external GitHub PRs</small></div>
-   <div class="metric"><strong>13</strong><small>External repositories with merged contributions</small></div>
-   <div class="metric"><strong>30</strong><small>External repositories with submitted PRs</small></div>
-   <div class="metric"><strong>Lean 4</strong><small>Machine-checked proofs and public independent-checker benchmarks</small></div>
+   <div class="metric"><strong>44</strong><small>Merged external pull requests</small></div>
+   <div class="metric"><strong>16</strong><small>Repositories with merged contributions</small></div>
+   <div class="metric"><strong>86</strong><small>Pull requests submitted across 35 external repositories</small></div>
+   <div class="metric"><strong>11</strong><small>Pull requests merged in NASA/JPL’s L4YAML</small></div>
  </div>
 </div>
 
 <section class="section" id="evidence">
   <div class="wrap">
-    <div class="section-label">Selected upstream contributions</div>
-    <h2>Correctness across boundaries.</h2>
-    <p class="section-intro">A valid proof, a successful test, a plausible number or a well-formed data structure can still fail to preserve the intended meaning. These merged contributions show how I investigate and repair that gap, from mathematical foundations to engineering interfaces.</p>
+    <div class="section-label">Selected upstream contributions · Case study</div>
+    <h2 id="l4yaml">NASA/JPL’s L4YAML</h2>
+    <p class="section-intro">A parser can distinguish two keys perfectly and still return the wrong value to a Python caller. Across <a href="https://github.com/nasa-jpl/L4YAML/pulls?q=is%3Apr+author%3Aheathsanchez+is%3Amerged">11 merged contributions</a>, I worked on the proofs, the interfaces and the evidence behind a passing build.</p>
     <div class="work-grid">
       <article class="work-card">
         <div class="card-head"><span class="card-index">01 / FORMAL METHODS</span><span class="card-pill">Merged upstream</span></div>
         <div class="source-brand"><img src="https://github.com/nasa-jpl.png?size=80" alt="" loading="lazy" decoding="async"><span>NASA/JPL L4YAML · Verified YAML</span></div>
-        <h3>Mathematical foundations of verified software</h3><div class="card-stat">PR #1</div>
-        <p>Contributed machine-checked serialization proofs linking executable and declarative well-formedness, document-scoped state and scanner/parser guards. Proved a separating witness for normative YAML versus current anchor commitment; the complete parser correspondence remains open.</p>
-        <div class="linkrow"><a href="https://github.com/nasa-jpl/L4YAML/pull/1" target="_blank" rel="noopener noreferrer">Inspect merged contribution ↗</a><span>Lean proofs</span></div>
+        <h3>What the scanner can guarantee</h3><div class="card-stat">PR #476</div>
+        <p>I proved in Lean that all six paths that record a pending mapping value rule out an open sequence at the same column. The proof covers those six paths. Full parser correspondence remains open.</p>
+        <div class="linkrow"><a href="https://github.com/nasa-jpl/L4YAML/pull/476" target="_blank" rel="noopener noreferrer">Inspect the proof ↗</a><span>Lean proofs</span></div>
       </article>
       <article class="work-card">
-        <div class="card-head"><span class="card-index">02 / AEROSPACE</span><span class="card-pill">Merged upstream</span></div>
-        <div class="source-brand"><img src="https://github.com/nyx-space.png?size=80" alt="" loading="lazy" decoding="async"><span>ANISE · Astrodynamics</span></div>
-        <h3>When reference-frame mathematics was wrong</h3><div class="card-stat long">662,045 km</div>
-        <p>A rotating-frame transformation mixed coordinate bases. The reproducer measured approximately 662,045 km of position disagreement. The merged fix uses the existing correct transformation composition and normalizes input units.</p>
-        <div class="linkrow"><a href="https://github.com/nyx-space/anise/pull/912" target="_blank" rel="noopener noreferrer">Inspect merged contribution ↗</a><span>PR #912</span></div>
-      </article>
-      <article class="work-card">
-        <div class="card-head"><span class="card-index">03 / AEROSPACE</span><span class="card-pill">Merged upstream</span></div>
-        <div class="source-brand"><img src="https://github.com/nyx-space.png?size=80" alt="" loading="lazy" decoding="async"><span>Nyx · Orbital mechanics</span></div>
-        <h3>When orbital data lost its frame meaning</h3><div class="card-stat long">8,922 km</div>
-        <p>A trajectory export silently assigned incorrect reference-frame metadata. A mixed-frame round-trip reproducer showed approximately 8,922 km of position disagreement. The fix preserves the selected rows’ frame or rejects mixed-frame exports.</p>
-        <div class="linkrow"><a href="https://github.com/nyx-space/nyx/pull/615" target="_blank" rel="noopener noreferrer">Inspect merged contribution ↗</a><span>PR #615</span></div>
-      </article>
-      <article class="work-card">
-        <div class="card-head"><span class="card-index">04 / AI INFRASTRUCTURE</span><span class="card-pill">Merged upstream</span></div>
-        <div class="source-brand"><img src="https://github.com/onnx.png?size=80" alt="" loading="lazy" decoding="async"><span>ONNX · Model interchange</span></div>
-        <h3>Valid AI models, different outputs</h3><div class="card-stat">PR #8791</div>
-        <p>Hardmax conversion from opset 12 to 13 changed model outputs even though both models passed structural validation. Independent expected-output regressions distinguish semantic correctness from successful conversion.</p>
-        <div class="linkrow"><a href="https://github.com/onnx/onnx/pull/8791" target="_blank" rel="noopener noreferrer">Inspect merged contribution ↗</a><span>Model semantics</span></div>
-      </article>
-      <article class="work-card">
-        <div class="card-head"><span class="card-index">05 / MISSION SYSTEMS</span><span class="card-pill">Merged upstream</span></div>
-        <div class="source-brand"><img src="https://github.com/OpenC3.png?size=80" alt="" loading="lazy" decoding="async"><span>OpenC3 COSMOS · Command and telemetry</span></div>
-        <h3>When telemetry integers silently changed</h3><div class="card-stat">PR #4433</div>
-        <p>Python accessors routed integers through floating point, losing precision above 2⁵³. The merged repair preserves exact signed and unsigned 64-bit integers across scalar, array and packet access in the tested public core.</p>
-        <div class="linkrow"><a href="https://github.com/OpenC3/cosmos/pull/4433" target="_blank" rel="noopener noreferrer">Inspect merged contribution ↗</a><span>Data integrity</span></div>
-      </article>
-      <article class="work-card">
-        <div class="card-head"><span class="card-index">06 / SCIENTIFIC COMPUTING</span><span class="card-pill">Merged upstream</span></div>
-        <div class="source-brand"><img src="https://github.com/OpenMDAO.png?size=80" alt="" loading="lazy" decoding="async"><span>OpenMDAO · Engineering optimization</span></div>
-        <h3>When derivatives pointed to the wrong answer</h3><div class="card-stat">PR #3848</div>
-        <p>Negative source indices could map to the wrong assembled Jacobian columns. A regression reproduces the incorrect optimization result and checks agreement with equivalent positive indices after repair.</p>
-        <div class="linkrow"><a href="https://github.com/OpenMDAO/OpenMDAO/pull/3848" target="_blank" rel="noopener noreferrer">Inspect merged contribution ↗</a><span>Numerical correctness</span></div>
-      </article>
-      <article class="work-card">
-        <div class="card-head"><span class="card-index">07 / ASSURANCE</span><span class="card-pill">Merged upstream</span></div>
-        <div class="source-brand"><img src="https://github.com/nasa-jpl.png?size=80" alt="" loading="lazy" decoding="async"><span>NASA/JPL L4YAML · Verification evidence</span></div>
-        <h3>When a green test report was misleading</h3><div class="card-stat">PR #232</div>
-        <p>Malformed JUnit XML could produce a misleading green report. The merged correction rejects the demonstrated invalid evidence, with positive and negative regression guards. It is not a claim of general XML conformance.</p>
-        <div class="linkrow"><a href="https://github.com/nasa-jpl/L4YAML/pull/232" target="_blank" rel="noopener noreferrer">Inspect merged contribution ↗</a><span>Evidence integrity</span></div>
-      </article>
-      <article class="work-card">
-        <div class="card-head"><span class="card-index">08 / INTERFACES</span><span class="card-pill">Merged upstream</span></div>
+        <div class="card-head"><span class="card-index">02 / INTERFACES</span><span class="card-pill">Merged upstream</span></div>
         <div class="source-brand"><img src="https://github.com/nasa-jpl.png?size=80" alt="" loading="lazy" decoding="async"><span>NASA/JPL L4YAML · Python/C boundary</span></div>
         <h3>When distinct keys became indistinguishable</h3><div class="card-stat">PR #290</div>
         <p>The verified parser distinguished keys containing embedded NULs, but a NUL-terminated foreign-function interface could collapse them. Length-aware interfaces preserve exact key and scalar identity.</p>
         <div class="linkrow"><a href="https://github.com/nasa-jpl/L4YAML/pull/290" target="_blank" rel="noopener noreferrer">Inspect merged contribution ↗</a><span>Semantic integrity</span></div>
       </article>
       <article class="work-card">
-        <div class="card-head"><span class="card-index">09 / PROOF CHECKING</span><span class="card-pill">Merged upstream</span></div>
+        <div class="card-head"><span class="card-index">03 / ASSURANCE</span><span class="card-pill">Merged upstream</span></div>
+        <div class="source-brand"><img src="https://github.com/nasa-jpl.png?size=80" alt="" loading="lazy" decoding="async"><span>NASA/JPL L4YAML · Verification evidence</span></div>
+        <h3>When a green test report was misleading</h3><div class="card-stat">PR #232</div>
+        <p>Malformed JUnit XML could produce a misleading green report. The merged correction rejects the demonstrated invalid evidence, with positive and negative regression guards. It is not a claim of general XML conformance.</p>
+        <div class="linkrow"><a href="https://github.com/nasa-jpl/L4YAML/pull/232" target="_blank" rel="noopener noreferrer">Inspect merged contribution ↗</a><span>Evidence integrity</span></div>
+      </article>
+    </div>
+    <p class="work-note">Related Lean work includes <a href="https://github.com/nasa-jpl/L4YAML/pull/1">serialization proofs</a> and <a href="https://github.com/nasa-jpl/L4YAML/pull/371">checking reported axiom dependencies by replay</a>. <a href="https://mathgraph.org/assurance/sample-finding/">Read the one-page test-report case study ↗</a></p>
+    <div class="section-label" style="margin-top:48px">Engineering contributions</div>
+    <h2>Correctness across boundaries.</h2>
+    <p class="section-intro">A change of units, a shared cache or a model conversion can change the meaning of a result. Each example links to the upstream review and repair.</p>
+    <div class="work-grid">
+      <article class="work-card">
+        <div class="card-head"><span class="card-index">04 / AEROSPACE</span><span class="card-pill">Merged upstream</span></div>
+        <div class="source-brand"><img src="https://github.com/nyx-space.png?size=80" alt="" loading="lazy" decoding="async"><span>ANISE · Astrodynamics</span></div>
+        <h3>When reference-frame mathematics was wrong</h3><div class="card-stat long">662,045 km</div>
+        <p>A rotating-frame transformation mixed coordinate bases. The reproducer measured approximately 662,045 km of position disagreement. The merged fix uses the existing correct transformation composition and normalizes input units.</p>
+        <div class="linkrow"><a href="https://github.com/nyx-space/anise/pull/912" target="_blank" rel="noopener noreferrer">Inspect merged contribution ↗</a><span>PR #912</span></div>
+      </article>
+      <article class="work-card">
+        <div class="card-head"><span class="card-index">05 / ROBOTICS</span><span class="card-pill">Merged upstream</span></div>
+        <div class="source-brand"><img src="https://github.com/foxglove.png?size=80" alt="" loading="lazy" decoding="async"><span>Foxglove MCAP · ROS and Protobuf</span></div>
+        <h3>Two recordings, one schema ID</h3><div class="card-stat">PR #1970</div>
+        <p>Two files can assign the same ID to different message formats. Reusing a decoder could silently swap field values. The Python readers now check the schema name and definition before reusing it.</p>
+        <div class="linkrow"><a href="https://github.com/foxglove/mcap/pull/1970" target="_blank" rel="noopener noreferrer">Inspect merged PR ↗</a><span>Data integrity</span></div>
+      </article>
+      <article class="work-card">
+        <div class="card-head"><span class="card-index">06 / AI INFRASTRUCTURE</span><span class="card-pill">Merged upstream</span></div>
+        <div class="source-brand"><img src="https://github.com/onnx.png?size=80" alt="" loading="lazy" decoding="async"><span>ONNX · Model interchange</span></div>
+        <h3>Valid AI models, different outputs</h3><div class="card-stat">PR #8791</div>
+        <p>Hardmax conversion from opset 12 to 13 changed model outputs even though both models passed structural validation. Independent expected-output regressions distinguish semantic correctness from successful conversion.</p>
+        <div class="linkrow"><a href="https://github.com/onnx/onnx/pull/8791" target="_blank" rel="noopener noreferrer">Inspect merged contribution ↗</a><span>Model semantics</span></div>
+      </article>
+      <article class="work-card">
+        <div class="card-head"><span class="card-index">07 / AEROSPACE</span><span class="card-pill">Merged upstream</span></div>
+        <div class="source-brand"><img src="https://github.com/nyx-space.png?size=80" alt="" loading="lazy" decoding="async"><span>Nyx · Orbital mechanics</span></div>
+        <h3>When orbital data lost its frame meaning</h3><div class="card-stat long">8,922 km</div>
+        <p>A trajectory export silently assigned incorrect reference-frame metadata. A mixed-frame round-trip reproducer showed approximately 8,922 km of position disagreement. The fix preserves the selected rows’ frame or rejects mixed-frame exports.</p>
+        <div class="linkrow"><a href="https://github.com/nyx-space/nyx/pull/615" target="_blank" rel="noopener noreferrer">Inspect merged contribution ↗</a><span>PR #615</span></div>
+      </article>
+      <article class="work-card">
+        <div class="card-head"><span class="card-index">08 / MISSION SYSTEMS</span><span class="card-pill">Merged upstream</span></div>
+        <div class="source-brand"><img src="https://github.com/OpenC3.png?size=80" alt="" loading="lazy" decoding="async"><span>OpenC3 COSMOS · Command and telemetry</span></div>
+        <h3>When telemetry integers silently changed</h3><div class="card-stat">PR #4433</div>
+        <p>Python accessors routed integers through floating point, losing precision above 2⁵³. The merged repair preserves exact signed and unsigned 64-bit integers across scalar, array and packet access in the tested public core.</p>
+        <div class="linkrow"><a href="https://github.com/OpenC3/cosmos/pull/4433" target="_blank" rel="noopener noreferrer">Inspect merged contribution ↗</a><span>Data integrity</span></div>
+      </article>
+      <article class="work-card">
+        <div class="card-head"><span class="card-index">09 / SCIENTIFIC COMPUTING</span><span class="card-pill">Merged upstream</span></div>
+        <div class="source-brand"><img src="https://github.com/OpenMDAO.png?size=80" alt="" loading="lazy" decoding="async"><span>OpenMDAO · Engineering optimization</span></div>
+        <h3>When derivatives pointed to the wrong answer</h3><div class="card-stat">PR #3848</div>
+        <p>Negative source indices could map to the wrong assembled Jacobian columns. A regression reproduces the incorrect optimization result and checks agreement with equivalent positive indices after repair.</p>
+        <div class="linkrow"><a href="https://github.com/OpenMDAO/OpenMDAO/pull/3848" target="_blank" rel="noopener noreferrer">Inspect merged contribution ↗</a><span>Numerical correctness</span></div>
+      </article>
+      <article class="work-card">
+        <div class="card-head"><span class="card-index">10 / AEROSPACE</span><span class="card-pill">Merged upstream</span></div>
+        <div class="source-brand"><img src="https://github.com/nyx-space.png?size=80" alt="" loading="lazy" decoding="async"><span>ANISE · Binary compatibility</span></div>
+        <h3>Can we still read the old files?</h3><div class="card-stat">PR #940</div>
+        <p>A dependency upgrade changed the encoding API. I tested the new implementation against files created before the upgrade, including an existing JPL lunar frame dataset.</p>
+        <div class="linkrow"><a href="https://github.com/nyx-space/anise/pull/940" target="_blank" rel="noopener noreferrer">Inspect merged PR ↗</a><span>Compatibility</span></div>
+      </article>
+      <article class="work-card">
+        <div class="card-head"><span class="card-index">11 / AUTOMOTIVE</span><span class="card-pill">Merged upstream</span></div>
+        <div class="source-brand"><img src="https://github.com/cantools.png?size=80" alt="" loading="lazy" decoding="async"><span>cantools · CAN bus databases</span></div>
+        <h3>When a cache returns the wrong database</h3><div class="card-stat">PR #910</div>
+        <p>A custom signal sorter could leave different inputs sharing an empty cache key. The loader now skips the disk cache when it cannot construct a key.</p>
+        <div class="linkrow"><a href="https://github.com/cantools/cantools/pull/910" target="_blank" rel="noopener noreferrer">Inspect merged PR ↗</a><span>Cache correctness</span></div>
+      </article>
+      <article class="work-card">
+        <div class="card-head"><span class="card-index">12 / PROOF CHECKING</span><span class="card-pill">Merged upstream</span></div>
         <div class="source-brand"><img src="https://github.com/leanprover.png?size=80" alt="" loading="lazy" decoding="async"><span>Lean Kernel Arena · Independent verification</span></div>
         <h3>When the proof checker needs checking</h3><div class="card-stat">PR #166</div>
         <p>The MathGraph checker update rejects recursors not derived from inductive declarations present in the environment, addressing two soundness gaps. The checker is derived from the sokonanoda/nanoda lineage; this is a scoped repair, not a claim of total kernel soundness.</p>
         <div class="linkrow"><a href="https://github.com/leanprover/lean-kernel-arena/pull/166" target="_blank" rel="noopener noreferrer">Inspect merged contribution ↗</a><span>Checker soundness</span></div>
       </article>
     </div>
-    <p class="work-note">Counts are a GitHub author-search snapshot on 26 November 2026: 26 merged PRs across 13 of 30 external repositories, excluding my own account and Metalogic Labs repositories. PRs include bug fixes, formal proofs and checker submissions/updates; not all are independent discoveries. Numerical discrepancies are controlled reproducer results, not reported flight incidents. Open-source contributions do not imply employment, institutional endorsement or whole-system certification. <a href="https://github.com/pulls?q=is%3Apr+author%3Aheathsanchez+-user%3Aheathsanchez+-org%3Ametalogiclabs+-user%3Ametalogiclabs" target="_blank" rel="noopener noreferrer">Browse the external PR history ↗</a>.</p>
-    <p class="work-note">Further merged work: <a href="https://github.com/nyx-space/nyx/pull/613">Nyx event-frame evaluation</a>, <a href="https://github.com/duncaneddy/brahe/pull/608">Brahe event-direction filtering</a>, <a href="https://github.com/ros2/rmw_cyclonedds/pull/634">ROS 2 deserialization lifetime repair</a>, and <a href="https://github.com/JSBSim-Team/jsbsim/pull/1543">JSBSim input validation</a>.</p>
+    <p class="work-note">On 14 December 2026, GitHub showed 86 public pull requests across 35 external repositories, including 44 merged across 16. This excludes my account and Metalogic Labs as repository owners. The count includes proofs, fixes and checker updates. The orbital discrepancies come from controlled reproductions. Open-source contributions do not imply employment, institutional endorsement or whole-system certification. <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr+is%3Apublic+author%3Aheathsanchez+-user%3Aheathsanchez+-org%3Ametalogiclabs+-user%3Ametalogiclabs" target="_blank" rel="noopener noreferrer">Browse the external PR history ↗</a>.</p>
+    <p class="work-note">Other merged fixes cover <a href="https://github.com/nyx-space/nyx/pull/613">Nyx event-frame evaluation</a>, <a href="https://github.com/duncaneddy/brahe/pull/608">Brahe event-direction filtering</a>, <a href="https://github.com/ros2/rmw_cyclonedds/pull/634">ROS 2 deserialization lifetime repair</a>, and <a href="https://github.com/JSBSim-Team/jsbsim/pull/1543">JSBSim input validation</a>.</p>
     <div style="margin-top:48px;">
       <div class="section-label">Additional evidence</div>
       <h2>Benchmarks, mathematics and systems.</h2>
       <div class="work-grid">
       <article class="work-card">
-        <div class="card-head"><span class="card-index">10 / COMPETITION</span><span class="card-pill">Official leaderboard</span></div>
+        <div class="card-head"><span class="card-index">13 / COMPETITION</span><span class="card-pill">Official leaderboard</span></div>
         <div class="source-brand"><img src="https://github.com/SAIRcompetition.png?size=80" alt="SAIR competition identity" loading="lazy" decoding="async"><span>Foundation for Science & AI Research</span></div>
         <h3>SAIR Mathematics Distillation</h3><div class="card-stat">98%</div>
         <p>196 of 200 Stage 2 problems (98%) on the official SAIR leaderboard. The Mathematics Distillation Challenge was co-organised by Prof. Terence Tao, Damek Davis and SAIR Foundation, and Stage 2 requires Lean proofs or explicit finite counterexamples.</p>
         <div class="linkrow"><a href="https://competition.sair.foundation/competitions/mathematics-distillation-challenge-equational-theories-stage2/overview" target="_blank" rel="noopener noreferrer">View official SAIR competition ↗</a><span>October 2026</span></div>
       </article>
       <article class="work-card">
-        <div class="card-head"><span class="card-index">11 / BENCHMARK</span><span class="card-pill review">Public results</span></div>
+        <div class="card-head"><span class="card-index">14 / BENCHMARK</span><span class="card-pill review">Public results</span></div>
         <div class="source-brand"><img src="https://github.com/leanprover.png?size=80" alt="leanprover repository owner avatar" loading="lazy" decoding="async"><span>Lean / Open source</span></div>
-        <h3>#1 in Lean Kernel Arena</h3><div class="card-stat long">71/71 · 130/130</div>
-        <p>In the published September round, our MathGraph checker was 17× faster than the official Lean kernel. Built on the sokonanoda/nanoda checker lineage.</p>
+        <h3>Lean Kernel Arena · #1 in September 2026</h3><div class="card-stat long">71/71 · 130/130</div>
+        <p>On that round’s Mathlib benchmark, our MathGraph checker ran 17× faster than the official Lean kernel. Built on the sokonanoda/nanoda checker lineage.</p>
         <div class="linkrow"><a href="https://arena.lean-lang.org/round/2026-09/" target="_blank" rel="noopener noreferrer">Inspect benchmark ↗</a><span>Sept 2026 round</span></div>
       </article>
       <article class="work-card">
-        <div class="card-head"><span class="card-index">12 / SYSTEMS</span><span class="card-pill">Merged upstream</span></div>
+        <div class="card-head"><span class="card-index">15 / SYSTEMS</span><span class="card-pill">Merged upstream</span></div>
         <div class="source-brand"><img src="https://github.com/ethereum.png?size=80" alt="ethereum repository owner avatar" loading="lazy" decoding="async"><span>Ethereum / Geth</span></div>
         <h3>Ethereum · Geth</h3><div class="card-stat">PR #35890</div>
         <p>Contributed a simpler snap-state-sync path: verify the raw Block Access List against its hash, then decode once through the canonical implementation.</p>
         <div class="linkrow"><a href="https://github.com/ethereum/go-ethereum/pull/35890" target="_blank" rel="noopener noreferrer">Inspect merged PR ↗</a><span>Oct 2026</span></div>
       </article>
       <article class="work-card">
-        <div class="card-head"><span class="card-index">13 / KERNEL</span><span class="card-pill review">Maintainer accepted V2</span></div>
+        <div class="card-head"><span class="card-index">16 / KERNEL</span><span class="card-pill review">Maintainer accepted V2</span></div>
         <div class="source-brand"><img src="tux.svg" alt="Tux Linux logo" loading="lazy" decoding="async"><span>Linux Kernel / Tux</span></div>
         <h3>Linux · rvgen</h3><div class="card-stat">V2</div>
         <p>Found ambiguous state/event transitions in the Linux verification generator. Proposed rejection before monitor generation; the maintainer said he would take the V2 patch. Merge not asserted.</p>
         <div class="linkrow"><a href="https://lists.openwall.net/linux-kernel/2026/10/16/793" target="_blank" rel="noopener noreferrer">Read maintainer reply ↗</a><span>Oct 2026</span></div>
       </article>
       <article class="work-card">
-        <div class="card-head"><span class="card-index">14 / MATHEMATICS</span><span class="card-pill">Merged upstream</span></div>
+        <div class="card-head"><span class="card-index">17 / MATHEMATICS</span><span class="card-pill">Merged upstream</span></div>
         <div class="source-brand"><img src="https://github.com/teorth.png?size=80" alt="teorth repository owner avatar" loading="lazy" decoding="async"><span>Equational Theories / GitHub</span></div>
         <h3>Equational Theories Project</h3><div class="card-stat">Lean</div>
         <p>A machine-checked proof of Law 43 term definability from swapped arguments, accepted into the open mathematical research repository.</p>
         <div class="linkrow"><a href="https://github.com/teorth/equational_theories/pull/1461" target="_blank" rel="noopener noreferrer">Inspect merged proof ↗</a><span>Aug 2026</span></div>
+      </article>
+      <article class="work-card">
+        <div class="card-head"><span class="card-index">18 / PROOF CHECKING</span><span class="card-pill">Merged upstream</span></div>
+        <div class="source-brand"><img src="https://github.com/leanprover.png?size=80" alt="" loading="lazy" decoding="async"><span>Lean Kernel Arena Beta · Nucleus</span></div>
+        <h3>Testing an independent Lean checker</h3><div class="card-stat">PR #16</div>
+        <p>I registered a reproducible Nucleus revision for the evolving Lean kernel interface. The replay records which inputs the checker accepts, rejects or leaves undecided.</p>
+        <div class="linkrow"><a href="https://github.com/leanprover/lean-kernel-arena-beta/pull/16" target="_blank" rel="noopener noreferrer">Inspect merged PR ↗</a><span>Nucleus</span></div>
       </article>
       </div>
     </div>
@@ -447,9 +481,9 @@
 
 <section class="section film-section" id="video">
   <div class="wrap">
-    <div class="section-label">See the work, not just a pitch</div>
-    <h2>A real project in three minutes.</h2>
-    <p class="section-intro">This is an existing recorded product demonstration of MathGraph's Warranted Release Agent. It's not a personal introduction video; it shows the style of evidence-driven work I do.</p>
+    <div class="section-label">MathGraph · Product demonstrations</div>
+    <h2>Which claims need checking again?</h2>
+    <p class="section-intro">In a controlled <a href="https://github.com/metalogiclabs/mathgraph/pull/297">MathGraph pull request</a>, changing one shared dependency flagged two of three claims for review. When we ran the checks, only one failed. That distinction tells a reviewer where to look and what actually broke.</p>
     <div class="film-plate">
       <div class="video-embed" id="video-player">
         <video
@@ -462,11 +496,10 @@
         </video>
       </div>
       <div class="film-content">
-        <span class="duration">02:59 · Product demonstration</span>
-        <h3>Make the decision as inspectable as the result.</h3>
-        <p>Watch how a release decision is tied to actual evidence, source identity, and the limits of what has been tested.</p>
-        <p class="film-notice">Press play here to watch the original demonstration, hosted on this site. No YouTube player or channel overlay.</p>
-        <p class="film-notice">The recording describes a specific project and its scoped tests; it is not a blanket proof of correctness.</p>
+        <span class="duration">02:59 · Earlier prototype</span>
+        <h3>Inside a release decision.</h3>
+        <p>This earlier Warranted Release Agent demo shows how a release decision depends on the exact code revision and the tests that ran.</p>
+        <a class="btn lime" href="https://mathgraph.org/">Explore MathGraph today ↗</a>
       </div>
     </div>
   </div>
