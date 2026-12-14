@@ -34,6 +34,7 @@ Additional historical evidence:
 Reproducer discrepancies are not actual mission incidents. Scoped contributions do not imply institutional employment, endorsements or whole-system certification.
 
 ## Branding
+- Small local identifiers in `logos/` use [ANISE](https://github.com/nyx-space/anise/blob/main/ANISE-logo.png), [MCAP](https://mcap.dev/img/mcap720.webp), [Brahe](https://github.com/duncaneddy/brahe/blob/main/docs/assets/favicon.png) and the project owners’ public GitHub avatars. The book, equivalence and signal symbols are custom illustrations for FormalBook, Equational Theories and cantools. These identifiers link to independent contributions and imply no endorsement.
 - Local `tux.svg` reproduces Garrett LeSage's CC0 redraw of Larry Ewing's Tux mascot, from https://github.com/garrett/Tux (credit to Larry Ewing, Garrett LeSage, and IFo Hancroft). This is community Linux imagery, not Linux Foundation or kernel maintainer endorsement.
 - Heath's supplied headshot in `heath-headshot.jpg` is reused as the small top-left logo and browser-tab icon. There is no large homepage portrait.
 - SAIR organizers are named as stated by the official competition, without implying an endorsement.
