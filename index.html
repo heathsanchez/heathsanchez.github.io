@@ -387,7 +387,7 @@
         <div class="card-head"><span class="card-index">12 / PROOF CHECKING</span><span class="card-pill">Merged upstream</span></div>
         <div class="source-brand"><img src="logos/lean.png" alt="" width="28" height="28" loading="lazy" decoding="async"><span>Lean Kernel Arena · Independent verification</span></div>
         <h3>When the proof checker needs checking</h3><div class="card-stat">PR #166</div>
-        <p>The MathGraph checker update rejects recursors not derived from inductive declarations present in the environment, addressing two soundness gaps. The checker is derived from the sokonanoda/nanoda lineage; this is a scoped repair, not a claim of total kernel soundness.</p>
+        <p>The MathGraph checker update rejects recursors not derived from inductive declarations present in the environment, addressing two soundness gaps. See MathGraph’s <a href="#lean-kernel-arena">first-place result from the inaugural round</a>.</p>
         <div class="linkrow"><a href="https://github.com/leanprover/lean-kernel-arena/pull/166" target="_blank" rel="noopener noreferrer">Inspect merged contribution ↗</a><span>Checker soundness</span></div>
       </article>
     </div>
@@ -404,12 +404,12 @@
         <p>196 of 200 Stage 2 problems (98%) on the official SAIR leaderboard. The Mathematics Distillation Challenge was co-organised by Prof. Terence Tao, Damek Davis and SAIR Foundation, and Stage 2 requires Lean proofs or explicit finite counterexamples.</p>
         <div class="linkrow"><a href="https://competition.sair.foundation/competitions/mathematics-distillation-challenge-equational-theories-stage2/overview" target="_blank" rel="noopener noreferrer">View official SAIR competition ↗</a><span>October 2026</span></div>
       </article>
-      <article class="work-card">
+      <article class="work-card" id="lean-kernel-arena">
         <div class="card-head"><span class="card-index">14 / BENCHMARK</span><span class="card-pill review">Public results</span></div>
         <div class="source-brand"><img src="logos/lean.png" alt="" width="28" height="28" loading="lazy" decoding="async"><span>Lean / Open source</span></div>
-        <h3>Lean Kernel Arena · #1 in September 2026</h3><div class="card-stat long">71/71 · 130/130</div>
-        <p>On that round’s Mathlib benchmark, our MathGraph checker ran 17× faster than the official Lean kernel. Built on the sokonanoda/nanoda checker lineage.</p>
-        <div class="linkrow"><a href="https://arena.lean-lang.org/round/2026-09/" target="_blank" rel="noopener noreferrer">Inspect benchmark ↗</a><span>Sept 2026 round</span></div>
+        <h3>1st Place — Inaugural Lean Kernel Arena (September Round, 2026)</h3><div class="card-stat long">201/201 correct</div>
+        <p>MathGraph ranked first among 26 proof checkers, with 100% correctness across all 201 scored tests and a <a href="https://arena.lean-lang.org/round/2026-09/test/mathlib/">17× faster Mathlib benchmark</a> than the official Lean kernel by the Arena’s virtual CPU time metric. Our checker builds on Jeremy Chen’s sokonanoda, part of the nanoda family.</p>
+        <div class="linkrow"><a href="https://arena.lean-lang.org/round/2026-09/" target="_blank" rel="noopener noreferrer">View final standings ↗</a><span>71 rejected · 130 accepted</span></div>
       </article>
       <article class="work-card">
         <div class="card-head"><span class="card-index">15 / SYSTEMS</span><span class="card-pill">Merged upstream</span></div>

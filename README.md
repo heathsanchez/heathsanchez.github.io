@@ -26,7 +26,7 @@ Selected merged work:
 
 Additional historical evidence:
 - [SAIR Mathematics Distillation Stage 2](https://competition.sair.foundation/competitions/mathematics-distillation-challenge-equational-theories-stage2/overview): 196/200 (98%) on the official leaderboard for both Solo model configurations.
-- [Lean Kernel Arena (September 2026 round)](https://arena.lean-lang.org/round/2026-09/checker/mathgraph/): dated benchmark results, not perpetual standings.
+- [1st Place — Inaugural Lean Kernel Arena (September Round, 2026)](https://arena.lean-lang.org/round/2026-09/). MathGraph ranked first among 26 checkers, with [201 correct results in 201 scored tests](https://arena.lean-lang.org/round/2026-09/checker/mathgraph/) and a [17× speedup on Mathlib](https://arena.lean-lang.org/round/2026-09/test/mathlib/) over the official kernel by the Arena’s virtual CPU time metric.
 - [Ethereum Geth #35890](https://github.com/ethereum/go-ethereum/pull/35890): merged upstream.
 - [Linux rvgen V2 maintainer reply](https://lists.openwall.net/linux-kernel/2026/10/16/793): accepted by maintainer; no merged claim.
 - [Equational Theories #1461](https://github.com/teorth/equational_theories/pull/1461): merged upstream.
